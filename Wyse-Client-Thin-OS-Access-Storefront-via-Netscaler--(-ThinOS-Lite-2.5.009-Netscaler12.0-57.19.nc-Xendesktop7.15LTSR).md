@@ -1,8 +1,8 @@
-**ThinOS Lite 2.5.009 **
+**ThinOS Lite 2.5.009**
 
-**Netscaler12.0 57.19.nc **
+**Netscaler12.0 57.19.nc**
 
-**Xendesktop7.15LTSR)**
+**Xendesktop7.15LTSR**
 
 
 
